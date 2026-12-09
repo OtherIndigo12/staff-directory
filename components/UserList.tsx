@@ -50,7 +50,7 @@ const UserList = () => {
                 type="text"
                 value={search}
                 onChange={(event) => setSearch(event.target.value)}
-                placeholder="Search Person's by Name"
+                placeholder="Search a Person by Name!"
                 className="flex-1 rounded-sm border border-zinc-300 px-3 py-2 text-black bg-white"
             />
             <button
